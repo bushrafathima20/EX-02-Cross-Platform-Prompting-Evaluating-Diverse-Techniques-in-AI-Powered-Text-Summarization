@@ -18,60 +18,72 @@ Speed
 
 User experience
 
-## Algorithm
-## Step 1: 
-Define the objective of summarizing the 500-word article on “The Basics of Blockchain Technology” for undergraduate students.
+Sure! You can use a **different Algorithm and Output** for the same experiment, so your record won't look identical to the previous one.
 
-## Step 2: 
-Select AI platforms such as ChatGPT, Google Gemini, and Claude for comparison.
+## **ALGORITHM (Alternative)**
 
-## Step 3: 
-Prepare three prompts using zero-shot, few-shot, and structured prompting techniques.
+**Step 1:** Identify the goal of generating short, accurate, and easy-to-understand summaries of blockchain technology for undergraduate students.
 
-## Step 4: 
-Submit the same article and prompts to each AI platform and collect the generated summaries.
+**Step 2:** Choose AI platforms such as ChatGPT, Gemini, and Claude to test their summarization capabilities.
 
-## Step 5: 
-Evaluate each summary based on accuracy, coherence, simplicity, speed, and user experience.
+**Step 3:** Prepare the same blockchain article as input for all selected AI platforms to ensure a fair comparison.
 
-## Step 6: 
-Assign scores from 1 to 5 for each evaluation criterion and compare the results.
+**Step 4:** Apply different prompting methods, including direct instructions, context-based prompts, and format-specific prompts.
 
-## Step 7: 
-Identify the best combination of AI platform and prompting technique based on the overall scores.
+**Step 5:** Generate summaries by specifying different requirements such as word limit, language simplicity, key concepts, and output format.
 
-## Step 8: 
-Present the results in a comparison table and select the most suitable approach for educational content summarization.
+**Step 6:** Analyze the generated summaries and check whether important technical concepts are preserved without introducing incorrect information.
 
-## Output
-# ChatGPT:
-Recommended Vacation Packages: • Beachfront resort in Bali with a diving certification course. • Maldives all-inclusive resort with snorkeling and private tours. • Costa Rica eco-lodge with underwater excursions and yoga.
+**Step 7:** Compare the summaries based on readability, completeness, factual correctness, organization, and response time.
 
-# Claude:
-Personalized Travel Suggestions: • Diving package in the Bahamas, complete with resort and activity booking. • Private Maldives villa with a guided snorkeling tour and beach access. • Bali wellness package that includes diving and local cultural experiences.
+**Step 8:** Record the observations and identify the AI platform and prompting method that produces the most effective summary for undergraduate students.
 
-# Evaluation:
-![image](https://github.com/user-attachments/assets/55327465-b176-4823-933a-1e42f4129479)
+## **OUTPUT (Alternative)**
 
-Winner: Tie – Both platforms interpreted the tabular input effectively.
+### **Prompt 1 – Direct Summarization**
 
-# 3. Missing Word Prompting
-# Prompt:
-```
-"User is interested in [tropical destinations] and [beach resorts]. Suggest vacation packages like _______."
-```
-# Outputs:
-# ChatGPT:
-You might enjoy an all-inclusive stay in the Maldives, complete with guided snorkeling tours, or a luxury resort in Hawaii with surfing lessons and oceanfront villas.
+Convert the article “The Basics of Blockchain Technology” into a short summary for college students. Explain the core idea, working process, important features, and uses of blockchain. Use simple language and avoid unnecessary technical terms. Limit the response to 120 words.
 
-# Claude:
-Explore trips to the Caribbean with private beach villas and optional water sport packages, or perhaps a retreat in the Seychelles featuring beach activities and local cultural experiences.
+### **Prompt 2 – Context-Based Prompting**
 
-# Evaluation:
-![image](https://github.com/user-attachments/assets/979ab7be-3bdc-44e1-af9b-40c822bdc37d)
-Winner: Claude – Slightly more creative with diverse vacation options.
+You are preparing study notes for undergraduate students who are new to blockchain technology. Read the article “The Basics of Blockchain Technology” and create a summary that helps them understand the concept quickly. Include the purpose of blockchain, how transactions are recorded, and why the technology is useful. Use easy examples and keep the summary concise.
 
-# Result:
-Thus, the summarized Result section based on the experiment using the three prompt types (Straightforward, Tabular Format, Missing Word) and two AI platforms (ChatGPT and Claude).
+### **Prompt 3 – Format-Based Prompting**
 
+Summarize the article “The Basics of Blockchain Technology” in the following format:
 
+- **Introduction:** What is blockchain?
+- **Working:** How are transactions stored and verified?
+- **Benefits:** What makes blockchain useful?
+- **Uses:** Where is it applied?
+- **Challenges:** What are its limitations?
+
+Use short points, simple English, and accurate information from the article only.
+
+### **Sample Output – Blockchain Summary**
+
+**Blockchain Technology – Short Notes**
+
+- **Introduction:** Blockchain is a digital record system that stores information in linked blocks.
+- **Working:** Transactions are verified by a network and added to blocks connected to previous blocks.
+- **Benefits:** It provides transparency, security, and data traceability without depending entirely on a central authority.
+- **Uses:** It is used in digital currencies, supply chains, healthcare, and identity management.
+- **Challenges:** It may face high energy usage, slow processing, costs, and regulatory issues.
+
+Blockchain helps maintain trustworthy digital records, but its effectiveness depends on how it is implemented.
+
+### **Expected Evaluation Table**
+
+| Prompting method     | Readability | Accuracy | Organization | Overall |
+| -------------------- | ----------- | -------- | ------------ | ------- |
+| Direct summarization | 4           | 4        | 3            | 11/15   |
+| Context-based        | 5           | 4        | 4            | 13/15   |
+| Format-based         | 5           | 5        | 5            | 15/15   |
+
+Sample scores for demonstration only — not actual measured platform results.
+
+### **Result**
+
+The experiment demonstrates that context-based and format-based prompts can improve the quality of AI-generated summaries. Format-based prompting provides well-organized information, while context-based prompting improves readability and student understanding. Therefore, specifying the audience, content requirements, and output structure helps generate effective educational summaries.
+
+If you want, I can also give you a **different comparison table and evaluation criteria** to match this new output.
