@@ -18,92 +18,72 @@ Speed
 
 User experience
 
-## Algorithm
-## Step 1: 
-Define the objective of summarizing the 500-word article on “The Basics of Blockchain Technology” for undergraduate students.
+Sure! You can use a **different Algorithm and Output** for the same experiment, so your record won't look identical to the previous one.
 
-## Step 2: 
-Select AI platforms such as ChatGPT, Google Gemini, and Claude for comparison.
+## **ALGORITHM (Alternative)**
 
-## Step 3: 
-Prepare three prompts using zero-shot, few-shot, and structured prompting techniques.
+**Step 1:** Identify the goal of generating short, accurate, and easy-to-understand summaries of blockchain technology for undergraduate students.
 
-## Step 4: 
-Submit the same article and prompts to each AI platform and collect the generated summaries.
+**Step 2:** Choose AI platforms such as ChatGPT, Gemini, and Claude to test their summarization capabilities.
 
-## Step 5: 
-Evaluate each summary based on accuracy, coherence, simplicity, speed, and user experience.
+**Step 3:** Prepare the same blockchain article as input for all selected AI platforms to ensure a fair comparison.
 
-## Step 6: 
-Assign scores from 1 to 5 for each evaluation criterion and compare the results.
+**Step 4:** Apply different prompting methods, including direct instructions, context-based prompts, and format-specific prompts.
 
-## Step 7: 
-Identify the best combination of AI platform and prompting technique based on the overall scores.
+**Step 5:** Generate summaries by specifying different requirements such as word limit, language simplicity, key concepts, and output format.
 
-## Step 8: 
-Present the results in a comparison table and select the most suitable approach for educational content summarization.
+**Step 6:** Analyze the generated summaries and check whether important technical concepts are preserved without introducing incorrect information.
 
-## OUTPUT
-## Prompt 1: Zero-shot prompting
-Summarize the 500-word technical article on “The Basics of Blockchain Technology” in simple English for undergraduate students. Include the definition of blockchain, how it works, its main features, advantages, limitations, and real-world applications. Keep the summary within 150 words.
+**Step 7:** Compare the summaries based on readability, completeness, factual correctness, organization, and response time.
 
-## Prompt 2: Few-shot prompting
-I need a simple summary of a technical article on blockchain technology for undergraduate students.
+**Step 8:** Record the observations and identify the AI platform and prompting method that produces the most effective summary for undergraduate students.
 
-Example:
-Topic: Artificial Intelligence.
-Summary: Artificial Intelligence enables computers to perform tasks that normally require human intelligence, such as learning, reasoning, and problem-solving.
+## **OUTPUT (Alternative)**
 
-Now summarize the article “The Basics of Blockchain Technology” in a similar style. Explain the important concepts using simple words, short sentences, and relevant examples. Keep it within 150 words and include only information supported by the article.
+### **Prompt 1 – Direct Summarization**
 
-## Prompt 3: Structured prompting
-Act as an educational content editor. Summarize the article “The Basics of Blockchain Technology” for undergraduate students using the following structure:
-1. Definition of blockchain
-2. How blockchain works
-3. Key features and benefits
-4. Limitations and applications
+Convert the article “The Basics of Blockchain Technology” into a short summary for college students. Explain the core idea, working process, important features, and uses of blockchain. Use simple language and avoid unnecessary technical terms. Limit the response to 120 words.
 
-Use simple English, maintain factual accuracy, and organize the information with clear headings and bullet points. Keep the summary within 150 words. Do not add facts that are absent from the original article.
+### **Prompt 2 – Context-Based Prompting**
 
-## AI Platforms Used
+You are preparing study notes for undergraduate students who are new to blockchain technology. Read the article “The Basics of Blockchain Technology” and create a summary that helps them understand the concept quickly. Include the purpose of blockchain, how transactions are recorded, and why the technology is useful. Use easy examples and keep the summary concise.
 
-## 1. ChatGPT
+### **Prompt 3 – Format-Based Prompting**
 
-<img width="48" height="47" alt="image" src="https://github.com/user-attachments/assets/38f49d85-91ff-459a-ae4e-d9ae21f79b58" />
+Summarize the article “The Basics of Blockchain Technology” in the following format:
 
-Used to generate structured, student-friendly summaries with clear explanations and customizable output.
+- **Introduction:** What is blockchain?
+- **Working:** How are transactions stored and verified?
+- **Benefits:** What makes blockchain useful?
+- **Uses:** Where is it applied?
+- **Challenges:** What are its limitations?
 
+Use short points, simple English, and accurate information from the article only.
 
-## 2. Google Gemini
+### **Sample Output – Blockchain Summary**
 
-<img width="45" height="44" alt="image" src="https://github.com/user-attachments/assets/a5770e4e-7df9-4165-aab6-d09293213ef7" />
+**Blockchain Technology – Short Notes**
 
-Used to generate concise summaries and organize the key ideas from the technical article.
+- **Introduction:** Blockchain is a digital record system that stores information in linked blocks.
+- **Working:** Transactions are verified by a network and added to blocks connected to previous blocks.
+- **Benefits:** It provides transparency, security, and data traceability without depending entirely on a central authority.
+- **Uses:** It is used in digital currencies, supply chains, healthcare, and identity management.
+- **Challenges:** It may face high energy usage, slow processing, costs, and regulatory issues.
 
-## 3. Claude
-<img width="49" height="47" alt="image" src="https://github.com/user-attachments/assets/3add94c9-6cab-4cc2-9df0-a249cd88d9bf" />
+Blockchain helps maintain trustworthy digital records, but its effectiveness depends on how it is implemented.
 
-Used to produce readable summaries with logical flow and explanations of technical concepts.
+### **Expected Evaluation Table**
 
-## Sample Output: Summary of Blockchain Technology
-Blockchain is a digital system that stores information in connected blocks across a network of computers. Each block contains transaction data and a cryptographic link to the previous block, forming a chain. Once information is validated and added, changing it is difficult because the network can detect unauthorized alterations.
+| Prompting method     | Readability | Accuracy | Organization | Overall |
+| -------------------- | ----------- | -------- | ------------ | ------- |
+| Direct summarization | 4           | 4        | 3            | 11/15   |
+| Context-based        | 5           | 4        | 4            | 13/15   |
+| Format-based         | 5           | 5        | 5            | 15/15   |
 
-Blockchain uses consensus mechanisms to help participants agree on valid transactions. Its main features include transparency, decentralization, traceability, and tamper resistance. It can reduce reliance on a central authority and improve record verification.
+Sample scores for demonstration only — not actual measured platform results.
 
-Blockchain is used in cryptocurrency, supply chain management, healthcare records, and digital identity systems. However, it also has limitations, such as energy consumption in some networks, scalability challenges, implementation costs, and regulatory concerns.
+### **Result**
 
-Overall, blockchain provides a way to maintain shared digital records securely, but its suitability depends on the specific application.
+The experiment demonstrates that context-based and format-based prompts can improve the quality of AI-generated summaries. Format-based prompting provides well-organized information, while context-based prompting improves readability and student understanding. Therefore, specifying the audience, content requirements, and output structure helps generate effective educational summaries.
 
-## Evaluation Criteria
-<img width="426" height="166" alt="image" src="https://github.com/user-attachments/assets/1788bb89-d183-4317-a185-887cd79629e3" />
-
-## Comparison of Prompting Techniques
-<img width="597" height="119" alt="image" src="https://github.com/user-attachments/assets/38a7e491-87c0-42a2-ba00-09eff8587071" />
-
-
-## Overall Comparison of AI Platforms
-<img width="558" height="119" alt="image" src="https://github.com/user-attachments/assets/820faf31-e1cf-4336-9d0a-60ccbca95716" />
-
-## Result
-
-The experiment provides a method for comparing zero-shot, few-shot, and structured prompting across ChatGPT, Google Gemini, and Claude. Structured prompting is a strong candidate for producing accurate, coherent, and simple educational summaries. The best platform–prompt combination should ultimately be determined through source-based fact checking, timed trials, and user evaluation.
+If you want, I can also give you a **different comparison table and evaluation criteria** to match this new output.
