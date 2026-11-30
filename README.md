@@ -44,7 +44,34 @@ Identify the best combination of AI platform and prompting technique based on th
 Present the results in a comparison table and select the most suitable approach for educational content summarization.
 
 ## Output
+# ChatGPT:
+Recommended Vacation Packages: • Beachfront resort in Bali with a diving certification course. • Maldives all-inclusive resort with snorkeling and private tours. • Costa Rica eco-lodge with underwater excursions and yoga.
 
-## Result
-The experiment provides a method for comparing zero-shot, few-shot, and structured prompting across ChatGPT, Google Gemini, and Claude. Structured prompting is a strong candidate for producing accurate, coherent, and simple educational summaries. The best platform–prompt combination should ultimately be determined through source-based fact checking, timed trials, and user evaluation.
+# Claude:
+Personalized Travel Suggestions: • Diving package in the Bahamas, complete with resort and activity booking. • Private Maldives villa with a guided snorkeling tour and beach access. • Bali wellness package that includes diving and local cultural experiences.
+
+# Evaluation:
+![image](https://github.com/user-attachments/assets/55327465-b176-4823-933a-1e42f4129479)
+
+Winner: Tie – Both platforms interpreted the tabular input effectively.
+
+# 3. Missing Word Prompting
+# Prompt:
+```
+"User is interested in [tropical destinations] and [beach resorts]. Suggest vacation packages like _______."
+```
+# Outputs:
+# ChatGPT:
+You might enjoy an all-inclusive stay in the Maldives, complete with guided snorkeling tours, or a luxury resort in Hawaii with surfing lessons and oceanfront villas.
+
+# Claude:
+Explore trips to the Caribbean with private beach villas and optional water sport packages, or perhaps a retreat in the Seychelles featuring beach activities and local cultural experiences.
+
+# Evaluation:
+![image](https://github.com/user-attachments/assets/979ab7be-3bdc-44e1-af9b-40c822bdc37d)
+Winner: Claude – Slightly more creative with diverse vacation options.
+
+# Result:
+Thus, the summarized Result section based on the experiment using the three prompt types (Straightforward, Tabular Format, Missing Word) and two AI platforms (ChatGPT and Claude).
+
 
