@@ -21,5 +21,5 @@ User experience
 ## Algorithm
 
 ## Result
-
+The experiment provides a method for comparing zero-shot, few-shot, and structured prompting across ChatGPT, Google Gemini, and Claude. Structured prompting is a strong candidate for producing accurate, coherent, and simple educational summaries. The best platform–prompt combination should ultimately be determined through source-based fact checking, timed trials, and user evaluation.
 
